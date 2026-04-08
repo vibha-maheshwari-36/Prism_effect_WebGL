@@ -27,7 +27,7 @@ const config = getConfig()
 
 export default function App() {
     return (
-        <div style={{ width: '100vw', height: '100vh', background: '#000', position: 'relative', overflow: 'hidden' }}>
+        <div style={{ position: 'fixed', top: 0, left: 0, width: '100vw', height: '100vh', background: '#000' }}>
             <Prism {...config} />
         </div>
     )
