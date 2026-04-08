@@ -429,7 +429,7 @@ const Prism = ({
         suspendWhenOffscreen
     ]);
 
-    return <div className="w-full h-full relative" ref={containerRef} />;
+    return <div style={{ width: "100%", height: "100%", position: "relative" }} ref={containerRef} />;
 };
 
 export default Prism;
